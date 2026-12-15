@@ -13,7 +13,7 @@ public class AsyncConfig {
     @Bean(name = "llmTaskExecutor")
     public Executor llmTaskExecutor() {
         ThreadPoolTaskExecutor executor = new ThreadPoolTaskExecutor();
-        executor.setCorePoolSize(10);
+        executor.setCorePoolSize(50);  // 10 -> 50 재시도
         executor.setMaxPoolSize(50);
         executor.setQueueCapacity(100);
         executor.setThreadNamePrefix("llm-async-");
