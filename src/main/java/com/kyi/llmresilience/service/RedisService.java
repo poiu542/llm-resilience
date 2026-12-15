@@ -14,7 +14,7 @@ public class RedisService {
 
     private static final String KEY_PREFIX = "llm:request:";
     private static final int WINDOW_SIZE = 60;      // 60초 윈도우
-    private static final int THRESHOLD = 10000;         // 분당 40건 임계값
+    private static final int THRESHOLD = 40;         // 분당 40건 임계값
 
     public boolean checkAndCount(String userId) {
         String key = KEY_PREFIX + "global";
