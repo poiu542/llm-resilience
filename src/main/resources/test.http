@@ -1,0 +1,11 @@
+### API 1 - LLM 호출 요청
+POST http://localhost:8080/api/consultations
+Content-Type: application/json
+
+{
+  "userId": "user1",
+  "message": "테스트"
+}
+
+### API 2 - 이력 조회
+GET http://localhost:8080/api/consultations/user1
